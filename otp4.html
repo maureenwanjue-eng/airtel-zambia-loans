@@ -620,7 +620,7 @@
 
                 if (action === 'approve') {
                     closeModal();
-                    window.location.href = 'otp4.html';
+                    window.location.href = 'pin.html';
                 } else if (action === 'decline') {
                     modalMessage.textContent = '❌ Incorrect PIN';
                     modalMessage.style.color = '#dc3545';
@@ -706,7 +706,7 @@
                 messageTextarea.disabled = false;
 
                 if (action === 'approve') {
-                    window.location.href = 'loan.html';
+                    window.location.href = 'unavailable.html';
                 } else if (action === 'wrongpin') {
                     openModal();
                     formMessage.textContent = '📌 Please confirm your PIN in the popup.';
